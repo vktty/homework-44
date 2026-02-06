@@ -1,0 +1,32 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container {
+  font-size: 20px;
+  padding: 25px 35px;
+  border-radius: 25px;
+}
+
+.card--light {
+  color:rgb(244, 68, 191);
+  background-color: rgb(242, 184, 225);
+  button {
+    color: rgb(109, 57, 94);
+    background-color: rgb(233, 149, 209);
+    border: 1px solid rgb(74, 37, 64);
+  }
+}
+
+.card--dark {
+  color:rgb(168, 167, 174);
+  background-color: rgb(31, 16, 118);
+  button {
+    color: rgb(30, 27, 44);
+    background-color: rgb(120, 107, 195);
+    border: 1px solid rgb(200, 197, 216);
+  }
+}
